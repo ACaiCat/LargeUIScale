@@ -1,7 +1,7 @@
 {
   "id": "large_ui_scale",
   "name": "UI比例补丁",
-  "description": "最大化的UI比例",
+  "description": "将UI比例修改为280%，更加贴近PE端的UI比例，缺点是小地图会占大半屏",
   "version": "1.0.0",
   "author": "Cai",
   "dllFileName": "LargeUIScale.dll",
