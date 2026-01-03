@@ -1,0 +1,18 @@
+{
+  "id": "large_ui_scale",
+  "name": "UI比例补丁",
+  "description": "最大化的UI比例",
+  "version": "1.0.0",
+  "author": "Cai",
+  "dllFileName": "LargeUIScale.dll",
+  "entryPoint": {
+    "typeName": "LargeUIScale.Patcher",
+    "methodName": "Initialize"
+  },
+  "targetGames": [
+    "tModLoader",
+    "Terraria"
+  ],
+  "priority": 200,
+  "enabled": true
+}
